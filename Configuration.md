@@ -38,6 +38,15 @@ Stack similar items together and sort them according to specified principles. Th
 
 <br>
 
+#### collect-despawn
+
+> Experimental function
+
+Collect all dropped items that are about to disappear in the server into the public trash bin. These items include but are not limited to items that disappear due to despawn time, cactus damage, magma damage, or explosion damage. Items that disappear because of being dropped into the void are exceptions.
+
+
+<br><br>
+
 ### Sorting Principle
 
 The system will sort items according to some principles. An ordered list in the configuration file indicates the sorting principles. When the system needs to evaluate which of the two items has a higher priority, it will start scoring from the first principle. If the scores of the two item stack are the same, the next principle will be considered, and go on.
@@ -72,4 +81,12 @@ The more the better.
 
 Sort by the time placed in the inventory. Newer is better
 
-<br>
+
+
+<br><br>
+
+### Config Auto Update
+
+Starting from 1.1.0, the plugin will automatically update the config file to the latest version. Before the update starts, the plugin will backup the old config file to the ./backup folder.
+
+The updated config file will retain most comments, if the updated config file is not satisfactory or contains error, you can manually replace the updated config file with the backed up one.
