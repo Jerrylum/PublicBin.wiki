@@ -26,6 +26,12 @@ Despawn an item stack after a certain amount of time. Every item stack has its o
 
 <br>
 
+#### clear-intervals
+
+Remove all items at regular intervals. Show warning messages when the trash bin is about to be cleared.
+
+<br>
+
 #### remove-when-full
 
 Remove item stacks when there is not much space left. The system will remove item stacks with lower priority. Please check the `Sorting Principle` section to understand how the system calculates the priority.
